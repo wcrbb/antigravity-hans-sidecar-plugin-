@@ -1,0 +1,6 @@
+*.exe
+*.tmp
+*.log
+SHA256SUMS
+.DS_Store
+Thumbs.db
